@@ -48,7 +48,7 @@ All business logic and calculations were performed using SQL, including:
 - High-value orders and AOV insights
 
 <p align="center">
-  <img src="Images/Screenshot 2026-02-03 164116.png" width="800">
+  <img src="assets/Images/Screenshot 2026-02-03 164116.png" width="800">
   <br>
   <em>Figure 1</em>
 </p>
@@ -63,7 +63,7 @@ All business logic and calculations were performed using SQL, including:
 - Average price comparison across pizzas
 
 <p align="center">
-  <img src="Images/Screenshot 2026-02-03 165235.png" width="800">
+  <img src="assets/Images/Screenshot 2026-02-03 165235.png" width="800">
   <br>
   <em>Figure 2</em>
 </p>
@@ -76,7 +76,7 @@ All business logic and calculations were performed using SQL, including:
 - Day-wise category popularity
 
 <p align="center">
-  <img src="Images/Screenshot 2026-02-03 175348.png" width="800">
+  <img src="assets/Images/Screenshot 2026-02-03 175348.png" width="800">
   <br>
   <em>Figure 3</em>
 </p>
@@ -89,7 +89,7 @@ All business logic and calculations were performed using SQL, including:
 - Impact (expected business outcome)
 
 <p align="center">
-  <img src="Images/Screenshot 2026-02-03 175405.png" width="800">
+  <img src="assets/Images/Screenshot 2026-02-03 175405.png" width="800">
   <br>
   <em>Figure 4</em>
 </p>
@@ -108,4 +108,5 @@ All business logic and calculations were performed using SQL, including:
 - Prioritize high-performing pizzas and sizes
 - Optimize pricing and upsell high-volume items
 - Increase basket size through category-led bundling strategies
+
 
