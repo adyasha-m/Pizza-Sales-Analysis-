@@ -47,7 +47,13 @@ All business logic and calculations were performed using SQL, including:
 - Weekday vs Weekend performance
 - High-value orders and AOV insights
 
-![](<Screenshot 2026-02-03 164116.png>)
+<p align="center">
+  <img src="Images/Screenshot 2026-02-03 164116.png" width="800">
+  <br>
+  <em>Figure 1</em>
+</p>
+
+
 
 ### 2️⃣ Product Performance
 
@@ -56,7 +62,11 @@ All business logic and calculations were performed using SQL, including:
 - High-volume vs low-revenue products
 - Average price comparison across pizzas
 
-![](<Screenshot 2026-02-03 165235.png>)
+<p align="center">
+  <img src="Images/Screenshot 2026-02-03 165235.png" width="800">
+  <br>
+  <em>Figure 2</em>
+</p>
 
 ### 3️⃣ Category & Menu Analysis
 
@@ -65,7 +75,11 @@ All business logic and calculations were performed using SQL, including:
 - Pareto (80/20) analysis of products
 - Day-wise category popularity
 
-![](<Screenshot 2026-02-03 175348.png>)
+<p align="center">
+  <img src="Images/Screenshot 2026-02-03 175348.png" width="800">
+  <br>
+  <em>Figure 3</em>
+</p>
 
 ### 4️⃣ Business Recommendations
 
@@ -74,7 +88,11 @@ All business logic and calculations were performed using SQL, including:
 - What to do (recommended action)
 - Impact (expected business outcome)
 
-![](<Screenshot 2026-02-03 175405.png>)
+<p align="center">
+  <img src="Images/Screenshot 2026-02-03 175405.png" width="800">
+  <br>
+  <em>Figure 4</em>
+</p>
 
 ## 📌 Key Insights
 
@@ -90,3 +108,4 @@ All business logic and calculations were performed using SQL, including:
 - Prioritize high-performing pizzas and sizes
 - Optimize pricing and upsell high-volume items
 - Increase basket size through category-led bundling strategies
+
